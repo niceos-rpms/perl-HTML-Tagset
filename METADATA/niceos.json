@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-html-tagset:perl-html-tagset:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-HTML-Tagset@3.24-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ff4c0649d339363aa859c5e234b635683b8e018405b1dca97430ed2c2fa6ce17",
+  "metadata_format": 2,
+  "package_dir": "perl-HTML-Tagset",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-HTML-Tagset.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "HTML-Tagset-3.24.tar.gz",
+        "gost12": "db2f222f113a9a384f07a1b7b757ff443936d23a1d13a58aa8798473e9a8029c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "HTML-Tagset-3.24.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/P/PE/PETDANCE/HTML-Tagset-3.24.tar.gz",
+        "sha256": "eb89e145a608ed1f8f141a57472ee5f69e67592a432dcd2e8b1dbb445f2b230b",
+        "size": 8120,
+        "token": "https://cpan.metacpan.org/authors/id/P/PE/PETDANCE/HTML-Tagset-3.24.tar.gz",
+        "wanted": "HTML-Tagset-3.24.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.24-1",
+    "gost12": "d841898fc9cdbbed766a109988937eb7829f48bc73aea9275b8aed725c1588a9",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-HTML-Tagset",
+    "preprocessed_sha256": "e71a4d7c4605bb7b272e65bbb9a7a0c959e5e2ef5fc6e9ee9254410736cad0ff",
+    "release": "1",
+    "sha256": "503aa7d63e6b5cdb5aa694697285a4f858f460ea48cc437584e846d3b136885e",
+    "summary": "HTML tagset for use in Perl",
+    "url": "https://metacpan.org/pod/HTML::Tagset",
+    "version": "3.24"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

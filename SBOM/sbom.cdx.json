@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/HTML::Tagset"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-HTML-Tagset",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTML-Tagset"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.24-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "503aa7d63e6b5cdb5aa694697285a4f858f460ea48cc437584e846d3b136885e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff4c0649d339363aa859c5e234b635683b8e018405b1dca97430ed2c2fa6ce17"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTML-Tagset@3.24-1",
+      "type": "library",
+      "version": "3.24-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eb89e145a608ed1f8f141a57472ee5f69e67592a432dcd2e8b1dbb445f2b230b"
+        }
+      ],
+      "name": "HTML-Tagset-3.24.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/P/PE/PETDANCE/HTML-Tagset-3.24.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "HTML-Tagset-3.24.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/HTML::Tagset"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-HTML-Tagset",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTML-Tagset"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.24-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "503aa7d63e6b5cdb5aa694697285a4f858f460ea48cc437584e846d3b136885e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff4c0649d339363aa859c5e234b635683b8e018405b1dca97430ed2c2fa6ce17"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTML-Tagset@3.24-1",
+      "type": "library",
+      "version": "3.24-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

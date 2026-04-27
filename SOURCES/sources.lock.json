@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "HTML-Tagset-3.24.tar.gz",
+      "gost12": "db2f222f113a9a384f07a1b7b757ff443936d23a1d13a58aa8798473e9a8029c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "HTML-Tagset-3.24.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/P/PE/PETDANCE/HTML-Tagset-3.24.tar.gz",
+      "sha256": "eb89e145a608ed1f8f141a57472ee5f69e67592a432dcd2e8b1dbb445f2b230b",
+      "size": 8120,
+      "token": "https://cpan.metacpan.org/authors/id/P/PE/PETDANCE/HTML-Tagset-3.24.tar.gz",
+      "wanted": "HTML-Tagset-3.24.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-HTML-Tagset",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.24-1",
+    "name": "perl-HTML-Tagset",
+    "release": "1",
+    "version": "3.24"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-HTML-Tagset.spec",
+    "gost12": "d841898fc9cdbbed766a109988937eb7829f48bc73aea9275b8aed725c1588a9",
+    "preprocessed_sha256": "e71a4d7c4605bb7b272e65bbb9a7a0c959e5e2ef5fc6e9ee9254410736cad0ff",
+    "sha256": "503aa7d63e6b5cdb5aa694697285a4f858f460ea48cc437584e846d3b136885e"
+  }
+}
